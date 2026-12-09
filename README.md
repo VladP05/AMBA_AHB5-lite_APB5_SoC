@@ -17,7 +17,7 @@ Small SoC bus interconnect design written in SystemVerilog. It connects an AHB-L
 
 ### 3. APB Slaves
 - **GPIO:** Basic register-controlled I/O port.
-- **Timer):** 32-bit counter/timer peripheral.
+- **Timer:** 32-bit counter/timer peripheral.
 
 ## Memory Map
 
